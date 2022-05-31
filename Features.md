@@ -1,10 +1,17 @@
 ## Spots
-> full CRUD functionality
+> Create a Spot as a signed in user
+> Update a Spot you made as a signed in user
+> Delete a Spot you made as a signed in user
+> Read a booking you made
 
 ## Bookings 
-> CRD functionality
+> Create a booking as a signed in user
+> Update a booking you made as a signed in user
+> Delete a booking you made as a signed in user
+> Read a booking you made
 
 ## Reviews
+> 
 
 ## Favorites
 
