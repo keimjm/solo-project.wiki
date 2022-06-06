@@ -12,18 +12,24 @@
 * Read a booking you made
 
 ## Reviews
-* Leave a review on a Spot that you stayed at as a user
-* Update your review 
+* View Reviews left on a post 
+* View your Reviews on your profile page
 
-## Favorites
-* Favorite a Spot as a signed in user 
-* Unfavorite a Spot as a signed in user
-* See your Favorites as a signed in user **BONUS**
+## User Profile
+* View your rooms, reviews, and reservations
+* Click on a room or reservation to take you to that room
+
+## Spot Search
+* Search for a room
+
+## Map
+* View rooms based on geographic location
+* Click on a marker to take you to that room
 
 # Bonus
 
-## User Profile
+## Favorites
+
 
 ## AWS upload
 
-## Spot Search
